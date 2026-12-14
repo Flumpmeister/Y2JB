@@ -21,7 +21,7 @@ function get_cobalt_buildnumber() {
     const match = navigator.userAgent.match(/Cobalt\/([\w.]+)-/);
     if (!match) return null;
     
-    const parts = match[1].split('.');
+    const parts = match[1].split('.');u
     return parts[parts.length - 1];
 }
 

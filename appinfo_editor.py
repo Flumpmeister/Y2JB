@@ -13,7 +13,7 @@ print("Backup created: appinfo.org.db")
 conn = sqlite3.connect('appinfo.db')
 cursor = conn.cursor()
 
-TITLE_IDS = ['PPSA01650', 'PPSA01651', 'PPSA01652']
+TITLE_IDS = ['PPSA01650', 'PPSA01651', 'PPSA01652']hehs
 
 for title_id in TITLE_IDS:
     print(f"\n--- Processing {title_id} ---")
